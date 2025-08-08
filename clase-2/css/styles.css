@@ -1,0 +1,115 @@
+/*
+este archivo css es unico
+para todo el proyecto
+
+
+*/
+
+/* p{
+    color: blue;
+} */
+
+/*
+clases, posee un nombre clave que va a estar dado por el programador
+las clases suelen ser especificas y mencionar la accion que van a 
+cumplir
+
+nomenclaturas => 
+
+camelCase => parrafoUno , parrafoDos
+
+kebab => parrafo-uno, parrafo-dos
+
+
+
+*/
+/* #pepito{
+    color: lightseagreen;
+    background-color: pink;
+    text-align: left;
+}
+#pepito p{
+    color: brown;
+}
+#pepito h2{
+    text-align: left;
+}
+div p{
+    color: red;
+}
+div p{
+    color: rgb(255, 242, 0);
+}
+
+
+
+.parrafoUno{
+    background-color: lightgray;
+    
+}
+.parrafoUno p{
+    color: violet;
+}
+
+.parrafoUno h2{
+    text-align: center;
+}
+
+.parrafoDos p{
+    color: rgb(21, 255, 0);
+} */ 
+
+/*
+selector llamado id => Identificador unico, e irrepetible. 
+id => se utiliza como selector en javascript.
+
+*/
+
+/* #pepito{
+    color: lightseagreen;
+    background-color: pink;
+}
+
+*/
+/*propiedades generales*/
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Underdog&display=swap');
+
+/*
+font-family: "Underdog", system-ui;
+font-family: "Roboto", sans-serif;
+*/
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+p{
+    font-family: "Roboto", sans-serif;
+}
+.headerIndex{
+    background-color: rgba(144, 238, 144, 0.44);
+}
+
+.navbar{
+    list-style:none;
+}
+
+.navbar li a{
+    text-decoration: none;
+    color: black;
+}
+
+h1{
+    font-family: "Underdog", system-ui;
+    font-weight: 900;
+    font-style: normal;
+}
+
+.tipografiaParrafoUno p{
+   font-family: "Underdog", system-ui;
+}

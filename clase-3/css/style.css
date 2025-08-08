@@ -1,0 +1,166 @@
+/*
+que por norma el tamaño de las letras o de la tipgrafia 
+es de 16px (medidas absolutas) => 1rem (medidas relativas)
+
+
+box - modeling
+
+nos ayuda a determinar el espacio que va a ocupar un 
+elemento.
+se distinguen 3 partes dentro del elemento
+
+la casa posee un patio interno (padding)
+un paredon nos va a limitar el patio interno(border)
+patio externo => va a interactuar con el resto de etiquetas(margin)
+
+medidas => absolutas y relativas
+
+absolutas => no va a importar el tamaño de pantalla siempre va a ser
+del mismo tamaño (PX)
+
+medida relativa se puede adaptar a los diferentes tamaños de pantalla
+
+%  => o podemos usarla en base a al 100% del ancho de la pantalla
+rem =>  la medida rem se dice que es relativa porque nos ayuda a trabajar el tamaño de fuentes en los dispositivos mobiles.
+
+
+*/
+
+
+
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+
+html{
+    font-size: 16px; 
+    /*  16px => 1rem 
+        18px => X 1.125 rem
+    */
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1.25rem;
+    
+}
+/* .header-centro{
+    display: flex;
+    width: 80%;
+    justify-content: center;
+}
+.header-izquierda{
+    width: 20%;
+} */
+.navbar{
+    display: flex;
+    list-style: none;
+    gap: 1.25rem;
+}
+.navbar li a{
+    text-decoration: none;
+    color: black;
+}
+.logo-alpine{
+    width: 100px; /*ancho*/
+    height: 25px ; /*alto, usenlo lo menos posible*/
+}
+
+.info-alpine{
+    /*
+    por defecto una etiqueta puede ser en inline o block
+    inline => son las etiquetas que por defecto solamente
+    ocupan el espacio de su contenido dentro del documento
+    block => son aquella que ocupan el 100% del ancho en el document
+    */
+    
+    display:flex;
+    /*flexbox por defecto posee 2 propiedades */
+    flex-direction: row; /*fila y columnas*/
+    flex-wrap:wrap;
+    justify-content:space-evenly;
+    height: 31.25rem;
+    background-color: lightblue;
+
+    /*align me permite mover los elementos del contenedor de arriba hacia abajo*/
+    align-items: center;
+
+
+}
+
+.noticia-alpine{
+    background-color: rgb(209, 209, 209);
+    width:23.75rem;
+    height: 400px;
+    /* padding: 10px;     */
+    /* padding-top: 10px ;
+    padding-right: 20px;
+    padding-bottom: 5px;
+    padding-left: 2.8125rem; */
+    /* padding:  10px 20px 0px 2.8125rem; */
+    padding: 20px 10px;
+    /*
+    border =>border-width border-style border-color 
+    */
+    /* border: 10px double black;  */
+    border-bottom: 10px solid black;
+    /* border-radius: 10px 20px 50% 20px ; rodondean las puntas
+    overflow: hidden; */
+    border-radius: 1.25rem;
+    /* margin:10px 5px 20px 10px ; */
+
+}
+.noticia-alpine button{
+    display: block;
+}
+.carrito-alpine{
+    width: 100%;
+}
+
+/* .section-principal {
+    overflow: scroll; overflow es una propiedad
+    que me permite a mi esconder excesos en los contenedores y en los elementos
+/* 
+.carrito-alpine{
+    width: 1500px;
+    height: 200px;
+    object-fit: contain;
+} */
+
+
+/**
+flexbox funciona con el concepto padre e hijo
+se le va a aplicar a una etiqueta contenedora la propiedad
+flex y va a afectar unicamente a sus hijos directos
+
+
+**/
+
+
+.noticia-1{
+    display: flex;
+    align-self: flex-end ;
+    order: 4;
+}
+.noticia-1 img{
+    width: 50%;
+
+}
+
+.noticia-2{
+align-self: start;
+background-color: lightcoral;
+order: 2;
+}
+
+.noticia-3{
+    background-color: aqua;
+    order: 3;
+}
+.noticia-4{
+    background-color: yellow;
+    order: 1;
+}
